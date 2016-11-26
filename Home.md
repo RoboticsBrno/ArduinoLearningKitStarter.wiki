@@ -37,3 +37,12 @@ Wiki stránka pro výukovou desku ArduninoLearningKitStarter.
 ## ArduinoLearningKitStarter - vizualizace (v0.1)
 
 ![ArduinoLearningKitStarter-gerber_viewer-front](https://github.com/yaqwsx/ArduinoLearningKitStarter/releases/download/0.1/ArduinoLearningKitStarter-gerber_viewer-front.png)
+
+## Foto
+![ALKSv0.1-IMG03-LED+PIEZE-DETAIL2](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ALKSv0.1-IMG03-LED_PIEZE-DETAIL2.JPG)
+
+![ALKSv0.1-IMG04-BTNS+POTS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ALKSv0.1-IMG04-BTNS_POTS.JPG)
+
+![ALKSv0.1-IMG07-ALL-TOP-DETAIL2](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ALKSv0.1-IMG07-ALL-TOP-DETAIL2.JPG)
+
+
