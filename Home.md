@@ -15,6 +15,9 @@ Kompletní výrobní podklady k verzi 0.1 lze najít v [Releases](https://github
 
 Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
 
+## Tutorial
+[Rychlý tutoriál na ArduinoLearningKitStarter.](https://www.youtube.com/watch?v=70eCpsUrcOA&feature=youtu.be)
+
 ## Pinout
 
 ```c
