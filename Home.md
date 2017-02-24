@@ -15,8 +15,16 @@ Kompletní výrobní podklady k verzi 0.1 lze najít v [Releases](https://github
 
 Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
 
+## Jak začít
+
+* nainstaluj si vývojové prostředí [Arduino IDE](arduino.cc)
+* [občas je potřeba nainstalovat ovladač pro některé klony Arduina (čínské verze) s USB převodníkem CH340](http://robotikabrno.cz/docs/arduino/ch341ser.exe)
+* projdi si následující [tutoriál](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Home/#tutorial) 
+
 ## Tutorial
 [Rychlý tutoriál na ArduinoLearningKitStarter.](https://www.youtube.com/watch?v=70eCpsUrcOA&feature=youtu.be)
+
+Poznámka: V tutoriálu se používá knihovna [LearningKit.h](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/LearningKit.h). Tuto knihovnu je potřeba nahrát do složky s Arduino projektem nebo si stáhnout [demo projekt](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ArduinoLearningKitStarter-demo-project.rar), v kterém je vše nachystáno.
 
 ## Pinout
 
