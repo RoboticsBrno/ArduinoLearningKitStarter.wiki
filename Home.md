@@ -9,7 +9,7 @@ Deska byla navržena tak, aby ji bylo možné připojit do Arduino Uno, tak Ardu
 
 Ve jednotlivých verzích byly určité chyby, které se průběžně opravují. Chyby jsou popsány v rámci [Issues](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/issues).  
 
-Nejaktuálnější výrobní podklady jsou k verzi 2.1 v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/2.1).
+Nejaktuálnější výrobní podklady jsou k verzi 2.1 v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/v2.1).
 
 Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
 
