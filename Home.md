@@ -2,16 +2,14 @@ Wiki stránka pro výukovou desku **Ardunino Learning Kit Starter** vytvořenou 
 
 Arduino Learning Kit Starter byl navržen v opensource programu [KiCAD](http://kicad-pcb.org/), aby bylo možné jej volně distribuovat a upravovat.
 
-Návrh je momentálně k dispozici pod licencí [CC BY-NC-SA v4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Návrh je momentálně k dispozici pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Kit obsahuje 4 standardní LEDky, jednu RGB LED, tři tlačítka, dva potenciometry, reproduktor, fotorezistor a konektor na teploměr DHT11.
 Deska byla navržena tak, aby ji bylo možné připojit do Arduino Uno, tak Arduino Nano (lze ji použít i jako přechodku pro Arduino Nano a shieldy určené pro Arduino Uno). 
 
-Konkrétní seznam použitých součástek zveřejníme časem.
+Ve jednotlivých verzích byly určité chyby, které se průběžně opravují. Chyby jsou popsány v rámci [Issues](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/issues).  
 
-Ve verzi 0.1 je několik chyb, které budou opraveny v další verzi. Jednotlivé chyby jsou sepsány v [Issues](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/issues).  
-
-Kompletní výrobní podklady k verzi 0.1 lze najít v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/0.1).
+Nejaktuálnější výrobní podklady jsou k verzi 2.1 v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/2.1).
 
 Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
 
