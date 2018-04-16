@@ -9,14 +9,14 @@ Deska byla navržena tak, aby ji bylo možné připojit do Arduino Uno, tak Ardu
 
 Ve jednotlivých verzích byly určité chyby, které se průběžně opravují. Chyby jsou popsány v rámci [Issues](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/issues).  
 
-Nejaktuálnější výrobní podklady jsou k verzi 2.1 v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/v2.1).
+Nejaktuálnější výrobní podklady jsou k verzi 3.1 v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/v3.1).
 
 Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
 
 ## Jak začít
 
 * nainstaluj si vývojové prostředí [Arduino IDE](arduino.cc)
-* [občas je potřeba nainstalovat ovladač pro některé klony Arduina (čínské verze) s USB převodníkem CH340](http://robotikabrno.cz/docs/arduino/ch341ser.exe)
+* [občas je potřeba nainstalovat ovladač pro některé klony Arduina (čínské verze) s USB převodníkem CH340](http://robotikabrno.cz/docs/arduino/ch341ser.exe), [u ESP32 ovladač pro CP2102](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip)
 * projdi si následující [tutoriál](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Home/#tutorial) 
 
 ## Tutorial
@@ -26,47 +26,31 @@ Poznámka: V tutoriálu se používá knihovna [LearningKit.h](https://github.co
 
 ## Pinout
 
-```c
-// ArduninoLearningKitStarter v0.1 
-// JP&JM&JS 9-16
 
-#define L_RGB_R       5 // LED_RGB_RED
-#define L_RGB_G      11 // LED_RGB_GREEN
-#define L_RGB_B       6 // LED_RGB_BLUE
-  
-#define L1_R         12 // LED_RED
-#define L2_Y         13 // LED_YELLOW
-#define L3_G          7 // LED_GREEN
-#define L4_B          8 // LED_BLUE
-
-#define SW1           3 // BUTTON_RIGHT
-#define SW2           4 // BUTTON_MIDDLE
-#define SW3           2 // BUTTON_LEFT
-
-#define PIEZO_A       9 // PIN_PIEZO_A
-#define PIEZO_B      10 // PIN_PIEZO_B 
-
-#define P1           A0 // POT_RIGHT
-#define P2           A1 // POT_LEFT
-
-#define PR           A2 // LIGHT_SENSOR (PHOTORESISTOR)
-
-#define DHT11        A3 // DHTPIN
-```
+| Prvek  | Značka  | Arduino | ESP32 |
+| ------------- | ------------- | ------------- | ------------- |
+| Červená LED  | L_R  | 12 | 22 |
+| Zelená LED  | L_G  | 7 | 17 |
+| Žlutá LED  | L_Y  | 13 | 23 |
+| Modrá LED  | L_B  | 8 | 5 |
+| RGB - Červená | L_RGB_R | 5 | 4 |
+| RGB - Modrá | L_RGB_B | 11 | 21 |
+| RGB - Zelená | L_RGB_G | 6 | 16 |
+| Tlačítko 1 | SW1 | 2 | 15 |
+| Tlačítko 2 | SW2 | 3 | 2 |
+| Tlačítko 3 | SW3 | 4 | 0 |
+| Potenciometr 1 | POT1 | A0 | 32 |
+| Potenciometr 2 | POT2 | A1 | 33 |
+| Piezo pin 1 | PIEZO1 | 9 | 19 |
+| Piezo pin 2 | PIEZO2 | 10 | 18 |
+| Snímač světla (fotorezistor) | PHOTO | A2 | 25 |
+| Teploměr DHT | DHT_PIN | A3 | 26 |
+| Servo 1 | S1 | 5 | 4 |
+| Servo 2 | S2 | 6 | 16 |
+| Servo 3 | S3 | 9 | 18 |
+| Servo 4 | S4 | 10 | 19 |
+| Servo 5 | S5 | 11 | 21 |
 
 ### [Testovací firmware](https://github.com/yaqwsx/ArduinoLearningKitStarter/blob/test_fw/test_fw/test_fw.ino)
 
 ### [Schema](https://github.com/yaqwsx/ArduinoLearningKitStarter/releases/download/0.1/robotarna_arduino.pdf)
-
-## ArduinoLearningKitStarter - vizualizace (v0.1)
-
-![ArduinoLearningKitStarter-gerber_viewer-front](https://github.com/yaqwsx/ArduinoLearningKitStarter/releases/download/0.1/ArduinoLearningKitStarter-gerber_viewer-front.png)
-
-## Foto
-![ALKSv0.1-IMG03-LED+PIEZE-DETAIL2](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ALKSv0.1-IMG03-LED_PIEZE-DETAIL2.JPG)
-
-![ALKSv0.1-IMG04-BTNS+POTS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ALKSv0.1-IMG04-BTNS_POTS.JPG)
-
-![ALKSv0.1-IMG07-ALL-TOP-DETAIL2](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ALKSv0.1-IMG07-ALL-TOP-DETAIL2.JPG)
-
-
