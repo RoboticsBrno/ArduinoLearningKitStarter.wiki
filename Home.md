@@ -1,6 +1,5 @@
 ***
 # **Wiki je ve výstavbě**
-![](https://upload.wikimedia.org/wikipedia/commons/7/74/Praha%2C_B%C5%99evnov%2C_Vypich%2C_obchodn%C3%AD_centrum_II.JPG)
 ***
 Wiki stránka pro výukovou desku **Ardunino Learning Kit Starter** vytvořenou v rámci komunity [RobotikaBrno](https://goo.gl/4PjeYu) pro kroužky/kurzy/workshopy pořádané [pobočkou Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
 
@@ -17,17 +16,6 @@ Nejaktuálnější výrobní podklady jsou k verzi 3.1 v [Releases](https://gith
 
 Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
 
-## Jak začít
+### [Testovací firmware](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/master/test_fw/test_fw.ino)
 
-* nainstaluj si vývojové prostředí [Arduino IDE](arduino.cc)
-* [občas je potřeba nainstalovat ovladač pro některé klony Arduina (čínské verze) s USB převodníkem CH340](http://robotikabrno.cz/docs/arduino/ch341ser.exe), [u ESP32 ovladač pro CP2102](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip)
-* projdi si následující [tutoriál](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Home/#tutorial) 
-
-## Tutorial
-[Rychlý tutoriál na ArduinoLearningKitStarter.](https://www.youtube.com/watch?v=70eCpsUrcOA&feature=youtu.be)
-
-Poznámka: V tutoriálu se používá knihovna [LearningKit.h](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/LearningKit.h). Tuto knihovnu je potřeba nahrát do složky s Arduino projektem nebo si stáhnout [demo projekt](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/0.1/ArduinoLearningKitStarter-demo-project.rar), v kterém je vše nachystáno.
-
-### [Testovací firmware](https://github.com/yaqwsx/ArduinoLearningKitStarter/blob/test_fw/test_fw/test_fw.ino)
-
-### [Schema](https://github.com/yaqwsx/ArduinoLearningKitStarter/releases/download/0.1/robotarna_arduino.pdf)
+### [Schema](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/latest/ALKS-v3.1-schema.pdf)
