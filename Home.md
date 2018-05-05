@@ -14,8 +14,6 @@ Ve jednotlivých verzích byly určité chyby, které se průběžně opravují.
 
 Nejaktuálnější výrobní podklady jsou k verzi 3.1 v [Releases](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/tag/v3.1).
 
-Pokud budete mít jakékoliv otázky nebo připomínky napište nám na email [robotikabrno@robotikabrno.cz](mailto:robotikabrno@robotikabrno.cz).
-
 ### [Testovací firmware](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/master/test_fw/test_fw.ino)
 
 ### [Schema](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/latest/ALKS-v3.1-schema.pdf)
