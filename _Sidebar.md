@@ -3,4 +3,4 @@
    * [Instalace SW](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-SW)
    * [První program](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/HW.cs)
 * [Pinout ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Pinout)
-* [Nefunguje to!](about:blank)
+* [Nefunguje to!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Sou%C4%8Dasn%C3%A1-omezen%C3%AD)
