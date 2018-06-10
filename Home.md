@@ -1,6 +1,3 @@
-***
-# **Wiki je ve výstavbě**
-***
 Wiki stránka pro výukovou desku **Ardunino Learning Kit Starter** vytvořenou v rámci komunity [RobotikaBrno](https://goo.gl/4PjeYu) pro kroužky/kurzy/workshopy pořádané [pobočkou Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
 
 Arduino Learning Kit Starter byl navržen v opensource programu [KiCAD](http://kicad-pcb.org/), aby bylo možné jej volně distribuovat a upravovat.
