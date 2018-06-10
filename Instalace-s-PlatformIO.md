@@ -1,1 +1,2 @@
--//-
+- [Nainstalujte si VSCode](https://code.visualstudio.com/docs/?dv=win)
+- [Přidejte si PlatformIO do VSCode](http://docs.platformio.org/en/latest/ide/vscode.html#installation)
