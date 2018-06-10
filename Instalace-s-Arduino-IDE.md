@@ -1,5 +1,5 @@
 - Pokud ještě nemáte, nainstalujte Arduino IDE [Microsoft Store](https://www.microsoft.com/cs-cz/p/arduino-ide/9nblggh4rsd8), [ostatní platformy](https://www.arduino.cc/en/Main/Software).
 - Nainstalujte knihovny:
   - [ESP32](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md)
-  - [ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter-library/releases/latest).
+  - [ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter-library/releases/latest)
   - [serva pro ESP32](https://github.com/RoboticsBrno/ESP32-Arduino-Servo-Library)
