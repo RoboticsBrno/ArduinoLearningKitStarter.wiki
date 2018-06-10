@@ -1,4 +1,5 @@
-Můžete použít některý z mnoha příkladů integrovaných v knihovně. Zde je jeden krátký příklad:
+Můžete použít některý z mnoha příkladů integrovaných v knihovně. 
+Zde je jeden krátký příklad:
 
 ```C
 #include <ALKS.h>
