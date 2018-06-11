@@ -1,3 +1,4 @@
+Česky
 - [Úvod](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki)
 - Začínáme s ALKS
   - [Nastavení desky ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Nastavení-desky-ALKS)
