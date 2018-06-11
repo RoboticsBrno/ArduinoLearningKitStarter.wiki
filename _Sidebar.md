@@ -8,3 +8,15 @@
   - [První program](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/První-program)
 - [Pinout ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Pinout)
 - [Nefunguje to!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Sou%C4%8Dasn%C3%A1-omezen%C3%AD)
+
+
+English -TODO-
+- [Introduction](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki)
+- Beginning with ALKS
+  - [Board settings of ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Nastavení-desky-ALKS)
+  - [Installation of SW](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-SW)
+    - [Arduino IDE](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-s-Arduino-IDE)
+    - [PlatformIO](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-s-PlatformIO)
+  - [First program](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/První-program)
+- [Pinout ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Pinout)
+- [It's not working!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Sou%C4%8Dasn%C3%A1-omezen%C3%AD)
