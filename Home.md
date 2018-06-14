@@ -22,4 +22,4 @@ Board was designed to be usable for both classic Arduino, Arduino Nano and ESP32
 
 ### [Test firmware](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/master/test_fw/test_fw.ino)
 
-### [Schemaic](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/latest/ALKS-v3.1-schema.pdf)
+### [Schematic](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/releases/download/latest/ALKS-v3.1-schema.pdf)
