@@ -1,0 +1,2 @@
+- [Install VSCode](https://code.visualstudio.com/docs/?dv=win)
+- [Setup PlatformIO in VSCode](http://docs.platformio.org/en/latest/ide/vscode.html#installation)
