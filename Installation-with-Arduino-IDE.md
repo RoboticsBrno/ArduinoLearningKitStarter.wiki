@@ -1,0 +1,5 @@
+- Install Arduino IDE [Microsoft Store](https://www.microsoft.com/cs-cz/p/arduino-ide/9nblggh4rsd8), [other platforms](https://www.arduino.cc/en/Main/Software).
+- Install libraries:
+  - [ESP32](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md)
+  - [ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter-library/releases/latest)
+  - [Servos for ESP32](https://github.com/RoboticsBrno/ESP32-Arduino-Servo-Library)
