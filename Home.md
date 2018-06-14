@@ -1,4 +1,4 @@
-[English version below]
+[[English version below](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki#english)]
 
 Wiki stránka pro výukovou desku **Ardunino Learning Kit Starter** vytvořenou v rámci komunity [RobotikaBrno](https://goo.gl/4PjeYu) pro kroužky/kurzy/workshopy pořádané [pobočkou Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
 
