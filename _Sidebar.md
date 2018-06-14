@@ -10,10 +10,10 @@
 - [Nefunguje to!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Sou%C4%8Dasn%C3%A1-omezen%C3%AD)
 
 
-English -TODO-
+English ß
 - [Introduction](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki)
 - Beginning with ALKS
-  - [Board settings of ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Nastavení-desky-ALKS)
+  - [Board settings of ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Board-settings-of-ALKS)
   - [Installation of SW](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Installation-of-SW)
     - [Arduino IDE](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Installation-with-Arduino-IDE)
     - [PlatformIO](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Installation-with-PlatformIO)
