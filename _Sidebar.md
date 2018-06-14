@@ -19,4 +19,4 @@ English ß
     - [PlatformIO](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Installation-with-PlatformIO)
   - [First program](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/First-program)
 - [Pinout ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Pinout-en)
-- [It's not working!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Sou%C4%8Dasn%C3%A1-omezen%C3%AD)
+- [It's not working!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Current-restrictions)
