@@ -1,6 +1,6 @@
 [[English version below](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki#english)]
 
-Wiki stránka pro výukovou desku **Ardunino Learning Kit Starter** vytvořenou v rámci komunity [RobotikaBrno](https://goo.gl/4PjeYu) pro kroužky/kurzy/workshopy pořádané [pobočkou Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
+Wiki stránka pro výukovou desku **Ardunino Learning Kit Starter** vytvořenou v rámci komunity [RobotikaBrno](https://goo.gl/4PjeYu) pro kroužky/kurzy/workshopy pořádané [pobočkou Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
 
 Arduino Learning Kit Starter byl navržen v opensource programu [KiCAD](http://kicad-pcb.org/), aby bylo možné jej volně distribuovat a upravovat.
 
@@ -13,9 +13,9 @@ Deska byla navržena tak, aby ji bylo možné připojit do Arduino Uno, Arduino 
 
 ###### English
 
-Wiki page for **Ardunino Learning Kit Starter** created within [RobotikaBrno](https://goo.gl/4PjeYu) for hobbies/courses/workshops organised by [pobočka Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
+Wiki page for **Ardunino Learning Kit Starter** created within [RobotikaBrno](https://goo.gl/4PjeYu) for hobbies/courses/workshops organised by [pobočka Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
 
-Arduino Learning Kit Starter was designed in open source software [KiCAD](http://kicad-pcb.org/), to allow his free distribution and editation.
+Arduino Learning Kit Starter was designed in open source software [KiCAD](http://kicad-pcb.org/), to allow his free distribution and editation.
 
 Kit contains 4 LED, 1 RGB LED, 3 switches, 2 potentiometers, piezo, photoresistor, connector for DHT11 temperature meter and 5 connectors for servos (because of IO limitations, all elements can't work simultaneously).
 Board was designed to be usable for both classic Arduino, Arduino Nano and ESP32 (it can be also used as reduction for Arduino Nano/ESP32 and shields for Arduino Uno - mind logical level voltage). 
