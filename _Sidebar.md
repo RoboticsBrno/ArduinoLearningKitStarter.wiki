@@ -17,6 +17,6 @@ English -TODO-
   - [Installation of SW](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-SW)
     - [Arduino IDE](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-s-Arduino-IDE)
     - [PlatformIO](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-s-PlatformIO)
-  - [First program](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/První-program)
+  - [First program](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/First-program)
 - [Pinout ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Pinout-en)
 - [It's not working!](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Sou%C4%8Dasn%C3%A1-omezen%C3%AD)
