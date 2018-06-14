@@ -13,7 +13,7 @@ Deska byla navržena tak, aby ji bylo možné připojit do Arduino Uno, Arduino 
 
 ###### English
 
-Wiki page for **Ardunino Learning Kit Starter** created within [RobotikaBrno](https://goo.gl/4PjeYu) for hobbies/courses/workshops organised by [pobočka Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
+Wiki page for **Ardunino Learning Kit Starter** created within [RobotikaBrno](https://goo.gl/4PjeYu) community for hobbies/courses/workshops organised by [pobočka Robotárna, Dům dětí a mládeže Brno, Helceletova](https://goo.gl/hgcqVy).
 
 Arduino Learning Kit Starter was designed in open source software [KiCAD](http://kicad-pcb.org/), to allow his free distribution and editation.
 
