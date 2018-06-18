@@ -6,7 +6,7 @@ Osazeny kondenzátory 10n (3 ks): C1, C2, C3 (pozor, je potřeba dát kondenzát
 Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se neosazují - způsobují problém při programování ESP32 DEVKITu)
 
 ###### ALKS Přední strana
-![ALKS přední strana](http://robotikabrno.cz/galleries/153/img/01.1%20-%20Top.JPG)
+![ALKS přední strana](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/01.1%20-%20Top.JPG)
 
 ALKS Zadní strana
 
@@ -16,39 +16,19 @@ ALKS Zadní strana
 
 ![](http://robotikabrno.cz/galleries/153/img/02.1%20-%201k%20R13,%2014,%2015,%2023,%2024,%201,%202,%2022,%2021,%2019,%2025.JPG)
  
-###### Následuje: Osazeny odpory 220R (5 Ks): R17, R16, R6, R9, R7
-
-![]()
-
 ###### Osazeny odpory 220R (5 Ks): R17, R16, R6, R9, R7
 
-![]()
- 
-###### Následuje: Osazeny kondenzátory 10n (3 ks): C1, C2, C3
-
-![]()
+![](http://robotikabrno.cz/galleries/153/img/03.1%20-%20220R%20R17,%2016,%206,%209,%207.JPG)
 
 ###### Osazeny kondenzátory 10n (3 ks): C1, C2, C3 (pozor, je potřeba dát kondenzátor o velikosti 10n - NE 100n jak je na DPS napsáno)
-
-![]()
- 
-###### Následuje: Osazen odpor 10k (1 ks): R4
 
 ![]()
 
 ###### Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se neosazují - způsobují problém s ESP32 DEVKITem)
 
 ![]()
- 
-###### Následuje: Osazen odpor 1k (1 ks): R20
-
-![]()
 
 ###### Osazen odpor 1k (1 ks): R20
-
-![]()
- 
-###### Následuje: Osazeny odpory 220R (3 ks): R8, R5, R18
 
 ![]()
 
