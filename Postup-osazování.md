@@ -8,7 +8,7 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se neosazují - z
 ###### ALKS Přední strana
 ![ALKS přední strana](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/01.1%20-%20Top.JPG)
 
-ALKS Zadní strana
+###### ALKS Zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/01.2%20-%20Bottom.JPG)
 
