@@ -1,5 +1,7 @@
 Návod na osazování DPS Arduino Learning Kit Starter s ESP32 (vývojový modul ESP32-DevKitC a jemu podobné).
-POZOR:
+
+###### POZOR:
+
 Osazeny kondenzátory 10n (3 ks): C1, C2, C3 (pozor, je potřeba dát kondenzátor o velikosti 10n - NE 100n jak je na DPS napsáno - potom je problém s programováním u ESP32 DEVKIT-C)
 Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se neosazují - způsobují problém při programování ESP32 DEVKITu)
 
