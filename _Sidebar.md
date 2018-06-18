@@ -1,5 +1,6 @@
 Česky
 - [Úvod](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki)
+- [Výroba ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Postup-osazování)
 - Začínáme s ALKS
   - [Nastavení desky ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Nastavení-desky-ALKS)
   - [Instalace SW](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Instalace-SW)
@@ -13,6 +14,7 @@
 
 English ß
 - [Introduction](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki)
+- [Manufacturing ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Postup-osazování) #CZE
 - Beginning with ALKS
   - [Board settings of ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Board-settings-of-ALKS)
   - [Installation of SW](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Installation-of-SW)
