@@ -45,47 +45,47 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/08.1%20-%20Micro%20USB.JPG)
 
-###### Osazen Micro USB konektor (zadní strana)
+###### Osazen Micro USB konektor - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/08.2%20-%20Micro%20USB%20bottom.JPG)
 
-###### Osazeny tlačítka: SW1, SW2, SW3
+###### Osazeny tlačítka (SW1, SW2, SW3)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/09.1%20-%20Switches%20SW1,%202,%203.JPG)
 
-###### Osazeny tlačítka (zadní strana)
+###### Osazeny tlačítka (SW1, SW2, SW3) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/09.2%20-%20Switches%20bottom.JPG)
 
-###### Osazeny LED: L_R (červená LED), L_Y (žlutá LED), L_G (zelená LED), L_B (modrá LED)
+###### Osazeny LED (L_R, L_Y, L_G, L_B)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/10.1%20-%20LEDs.JPG)
 
-###### Osazeny LED (zadní strana)
+###### Osazeny LED (L_R, L_Y, L_G, L_B) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/10.2%20-%20LEDs%20bottom.JPG)
 
-###### Osazeny zahnuté pinheady (+5V, IOR, 3V3)
+###### Osazen zahnutý pinhead analogové reference (+5V, IOR, 3V3)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/11.1%20-%20PINHEAD%20+5V,%20IOR,%203V3.JPG)
 
-###### Osazeny zahnuté pinheady (zadní strana)
+###### Osazen zahnutý pinhead analogové reference - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/11.2%20-%20PINHEAD%20bottom.JPG)
 
-###### Osazeny zahnuté pinheady Serial (T, R, -, +)
+###### Osazen zahnutý pinhead (Serial)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/12.1%20-%20PINHEAD%20Serial.JPG)
 
-###### Osazeny zahnuté pinheady (zadní strana)
+###### Osazen zahnutý pinhead (Serial) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/12.2%20-%20PINHEAD%20bottom.JPG)
 
-###### Osazeny zahnuté pinheady DHT11 (-, NC, A3, +)
+###### Osazen zahnutý pinhead (DHT11)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/13.1%20-%20PINHEAD%20DHT11.JPG)
 
-###### Osazeny zahnuté pinheady (zadní strana)
+###### Osazen zahnutý pinhead (DHT11) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/13.2%20-%20PINHEAD%20bottom.JPG)
 
@@ -93,7 +93,7 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/14.1%20-%20Female%20Headers.JPG)
 
-###### Osazeny dutinkové lišty (zadní strana)
+###### Osazeny dutinkové lišty pro ESP32 - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/14.2%20-%20Female%20Headers%20bottom.JPG)
 
@@ -101,55 +101,55 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/15.1%20-%20PINHEAD%20Double%20Row.JPG)
 
-###### Osazeny dvouřadé pinheady (zadní strana)
+###### Osazeny dvouřadé pinheady - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/15.2%20-%20PINHEAD%20Double%20Row%20bottom.JPG)
 
-###### Osazeny pinheady ANALOG SEN
+###### Osazen pinhead (ANALOG SEN)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/16.1%20-%20PINHEAD%20Analog%20Sen.JPG)
 
-###### Osazeny pinheady ANALOG SEN (zadní strana)
+###### Osazen pinhead (ANALOG SEN) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/16.2%20-%20PINHEAD%20Analog%20Sen%20bottom.JPG)
 
-###### Osazeny pinheady PIEZO ON
+###### Osazen pinhead (PIEZO ON)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/17.1%20-%20PINHEAD%20PIEZO%20ON.JPG)
 
-###### Osazeny pinheady PIEZO ON (zadní strana)
+###### Osazen pinhead (PIEZO ON) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/17.2%20-%20PINHEAD%20PIEZO%20ON%20bottom.JPG)
 
-###### Osazeny pinheady JP
+###### Osazen pinhead (JP)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/18.1%20-%20PINHEAD%20JP.JPG)
 
-###### Osazeny pinheady JP (zadní strana)
+###### Osazen pinhead (JP) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/18.2%20-%20PINHEAD%20JP%20bottom.JPG)
 
-###### Osazeny pinheady S1, S2, S3, S4, S5
+###### Osazeny pinheady (S1, S2, S3, S4, S5)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/19.1%20-%20PINHEAD%20S1,%202,%203,%204,%205.JPG)
 
-###### Osazeny pinheady (zadní strana)
+###### Osazeny pinheady (S1, S2, S3, S4, S5) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/19.2%20-%20PINHEAD%20S1,%202,%203,%204,%205%20bottom.JPG)
 
-###### Osazeny pinheady VCC_S
+###### Osazen pinhead (VCC_S)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/20.1%20-%20PINHEAD%20VCC_S.JPG)
 
-###### Osazeny pinheady (zadní strana)
+###### Osazen pinhead (VCC_S) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/20.2%20-%20PINHEAD%20VCC_S%20bottom.JPG)
 
-###### Osazen fotorezistor PHOTO
+###### Osazen fotorezistor (PHOTO)
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/21.1%20-%20PHOTO.JPG)
 
-###### Osazen fotorezistor (zadní strana)
+###### Osazen fotorezistor (PHOTO) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/21.2%20-%20PHOTO%20bottom.JPG)
 
@@ -157,7 +157,7 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/22.1%20-%20L_RGB.JPG)
 
-###### Osazena RGB LED (zadní strana)
+###### Osazena RGB LED (L_RGB) - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/22.2%20-%20L_RGB%20bottom.JPG)
 
@@ -165,7 +165,7 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/23.1%20-%20PIEZO.JPG)
 
-###### Osazeno PIEZO (zadní strana)
+###### Osazeno PIEZO - zadní strana
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/23.2%20-%20PIEZO%20bottom.JPG)
 
@@ -173,6 +173,6 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/24.1%20-%20Potentiometers%20POT1,%202.JPG)
 
-###### Osazeny potenciometry (zadní strana)
+###### Osazeny potenciometry - zadní strana
  
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/24.2%20-%20Potentiometers%20POT1,%202%20bottom.JPG)
