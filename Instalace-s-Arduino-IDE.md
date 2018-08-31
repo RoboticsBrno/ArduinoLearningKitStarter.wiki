@@ -1,5 +1,5 @@
 - Nainstalujte Arduino IDE [Microsoft Store](https://www.microsoft.com/cs-cz/p/arduino-ide/9nblggh4rsd8), [ostatní platformy](https://www.arduino.cc/en/Main/Software).
 - Nainstalujte knihovny:
-  - [ESP32](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md)
+  - [ESP32](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md)
   - ALKS - V Arduino IDE najděte Projekt -> Přidat knihovnu -> Spravovat knihovny... -> vyhledejte "ALKS" a nainstalujte jej.
   - [Serva pro ESP32](https://github.com/RoboticsBrno/ESP32-Arduino-Servo-Library) - Na odkazované stránce najděte zelené tlačíko "Clone or download" a vyberte "Download ZIP". V Arduino IDE najděte Projekt -> Přidat knihovnu -> Přidat .ZIP Knihovnu... -> vyberte stažený soubor.
