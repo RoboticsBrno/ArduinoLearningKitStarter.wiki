@@ -1,2 +1,3 @@
-- [Install VSCode](https://code.visualstudio.com/docs/?dv=win)
-- [Setup PlatformIO in VSCode](http://docs.platformio.org/en/latest/ide/vscode.html#installation)
+- [Install Visual Studio Code (VS Code)](https://code.visualstudio.com/docs/?dv=win)
+- [Setup PlatformIO in VS Code](http://docs.platformio.org/en/latest/ide/vscode.html#installation)
+- [Install the ALKS library using PlatformIO](https://platformio.org/lib/show/1745/ArduinoLearningKitStarter/installation)
