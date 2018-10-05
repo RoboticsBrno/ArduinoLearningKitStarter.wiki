@@ -1,2 +1,3 @@
-- [Nainstalujte si VSCode](https://code.visualstudio.com/docs/?dv=win)
-- [Přidejte si PlatformIO do VSCode](http://docs.platformio.org/en/latest/ide/vscode.html#installation)
+- [Nainstalujte si Visual Studio Code (VS Code)](https://code.visualstudio.com/docs/?dv=win)
+- [Přidejte si PlatformIO do VS Code](http://docs.platformio.org/en/latest/ide/vscode.html#installation)
+- [Nainstalujte si ALKS knihovnu přes PlatformIO](https://platformio.org/lib/show/1745/ArduinoLearningKitStarter/installation)
