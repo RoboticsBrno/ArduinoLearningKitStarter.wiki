@@ -37,7 +37,7 @@ Osazen odpor 10k (1 ks): R4 (zbylé odpory 10k: R10, R11 a R12 se **neosazují**
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/07.1%20-%20220R%20R8,%205,%2018.JPG)
 
-###### Je potřeba ulomit černé „piny“ na spodní straně micro USB konektoru
+###### Je potřeba ulomit černé zarážky na spodní straně micro USB konektoru
 
 ![](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/blob/wiki/osazovani/08.0%20-%20Micro%20USB.jpg)
 
