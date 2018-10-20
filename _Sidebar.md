@@ -13,7 +13,7 @@
 
 
 English ß
-- [Introduction](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki)
+- [Introduction](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki#english)
 - [Manufacturing ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Postup-osazování) #CZE
 - Beginning with ALKS
   - [Board settings of ALKS](https://github.com/RoboticsBrno/ArduinoLearningKitStarter/wiki/Board-settings-of-ALKS)
